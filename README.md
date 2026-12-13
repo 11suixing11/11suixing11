@@ -1,41 +1,18 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.webp">
-  <img alt="core · 让想法变得伟大" src="./assets/profile-banner-light.webp" width="1600">
-</picture>
+<img src="./assets/after-class.svg" width="1344" alt="窗外月亮升起，橘猫趴在书上睡觉。电脑里画着一棵树，前三层是满二叉树，第三层最右边的节点还有一个孩子。">
 
-我做本地学习工具、浏览器白板和算法训练站，也写下这些项目里的设计取舍。
+<details>
+<summary>屏幕上那棵树，最远的两个点之间有几条边？</summary>
 
-**[个人站 ↗](https://11suixing11.github.io/homepage/)** · [项目目录](https://11suixing11.github.io/homepage/projects/) · [文章归档](https://11suixing11.github.io/homepage/archive/)
+**5 条。** 从最左边的叶子往上走 2 步到根，再往右下走 3 步到最深的叶子。猫不算节点。
 
-## 精选项目
+</details>
 
-### [MindNotes Pro](https://github.com/11suixing11/mindnotes-pro) · 本地优先白板
+### 嗨，我是 core
 
-在浏览器里画草图和流程图，笔迹自动保存在当前浏览器。支持离线使用、图片和 PDF 导出，以及 JSON 备份。
+我用 C++ 写题，也给 [d&f 算法网](https://dfacm.xyz/) 写插件。除了[赛事日历](https://dfacm.xyz/calendar)，我还往 OJ 里塞了个[休息站](https://dfacm.xyz/wellbeing)，卡题了可以去捏泡泡。
 
-**[打开白板 ↗](https://11suixing11.github.io/mindnotes-pro/)** · `TypeScript` `React` `Canvas` `IndexedDB`
+[MindNotes Pro](https://11suixing11.github.io/mindnotes-pro/) 是我写的白板。想试试的话，给刚才那棵树添个叶子，看看答案会不会变。
 
-### [学习任务聚合平台](https://github.com/11suixing11/study-task-hub) · 多平台待办
+我还把几个平台的作业凑成了[一张清单](https://github.com/11suixing11/study-task-hub/releases)。毕竟，学习通里没作业，雨课堂里可不一定。
 
-把学习通、雨课堂等平台的作业和测验汇总到一张本地待办清单，按课程和截止时间查看。
-
-**[查看发布 ↗](https://github.com/11suixing11/study-task-hub/releases)** · `C# / .NET 10` `WPF` `SQLite`
-
-### [d&f算法网](https://github.com/11suixing11/dfacm-oj) · 在线评测与训练
-
-沿专题路线练题，查看提交评测结果，再回到错题复盘。赛事日历支持筛选和订阅。
-
-**[访问网站 ↗](https://dfacm.website/)** · [赛事日历 ↗](https://dfacm.website/calendar) · `Hydro OJ`
-
-## 工程笔记
-
-- [MindNotes Pro 的本地优先取舍](https://11suixing11.github.io/homepage/posts/mindnotes-local-first/)
-- [学习任务聚合平台怎样判断同步完成](https://11suixing11.github.io/homepage/posts/study-task-hub-sync/)
-- [从练题到复盘，d&f算法网的训练路径](https://11suixing11.github.io/homepage/posts/dfacm-training/)
-
-## 上游贡献
-
-- [Drawnix #449](https://github.com/plait-board/drawnix/pull/449) · 修复自由绘制时的鼠标中键平移。
-- [zimme-zoom #47](https://github.com/kulcsarrudolf/zimme-zoom/pull/47) · 改善图片查看器的键盘操作和读屏体验。
-- [MDXEditor #952](https://github.com/mdx-editor/editor/pull/952) · 让标题快捷键遵循配置的标题层级。
+[博客](https://11suixing11.github.io/homepage/) · [文章归档](https://11suixing11.github.io/homepage/archive/) · [项目与开源贡献](https://11suixing11.github.io/homepage/projects/)
